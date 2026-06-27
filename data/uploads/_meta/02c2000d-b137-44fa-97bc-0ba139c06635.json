@@ -1,0 +1,13 @@
+{
+  "upload_id": "02c2000d-b137-44fa-97bc-0ba139c06635",
+  "filename": "0627.MP3",
+  "total_size": 2217532,
+  "chunk_size": 5242880,
+  "total_chunks": 1,
+  "received_bytes": 2217532,
+  "received_chunks": [
+    0
+  ],
+  "complete": true,
+  "file_path": "data\\uploads\\02c2000d-b137-44fa-97bc-0ba139c06635\\0627.MP3"
+}
